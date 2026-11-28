@@ -1,1 +1,1 @@
-Login feature implementation
+Login with email
